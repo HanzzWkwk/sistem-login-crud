@@ -8,4 +8,4 @@ Fitur
 - halaman user
 - keluar dari program
 - jika sudah 3x percobaan login gagal maka program langsung dipaksa untuk berhenti
-- pesan username sudah ada ketika registrasi
+- pesan username sudah ada ketika registrasi dengan username yang sama
